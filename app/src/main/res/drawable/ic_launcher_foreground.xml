@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="21"
+        android:translateY="21">
+        <!-- Outer Circle Ring (Clock Face) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:pathData="M 33 5 C 17.5 5, 5 17.5, 5 33 C 5 48.5, 17.5 61, 33 61 C 48.5 61, 61 48.5, 61 33 C 61 17.5, 48.5 5, 33 5 Z" />
+        
+        <!-- Clock Hours hands -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#10B981"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M 33 33 L 33 18" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#10B981"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M 33 33 L 46 33" />
+        
+        <!-- Centered Currency Detailing symbol representing trackable earnings -->
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M 33,26 C 30,26 28,28 28,30 C 28,31.5 29,32.5 31,33 C 33,33.5 35,34 35,35 C 35,36 34,37 32,37 C 30,37 29.5,36 29,35.5 L 27,37.5 C 28,39 29.5,40 31.5,40.5 L 31.5,44 L 34.5,44 L 34.5,40.5 C 37,40 38.5,38.5 38.5,36 C 38.5,33.5 36.5,32.5 34.5,32 C 32.5,31.5 31.5,31 31.5,30 C 31.5,29 32.5,28.5 34,28.5 C 35.5,28.5 36.5,29 37,30 L 39,28 C 38,26.5 36,25.5 34.5,25.2 L 34.5,22 L 31.5,22 L 31.5,25.2 Z" />
+    </group>
+</vector>

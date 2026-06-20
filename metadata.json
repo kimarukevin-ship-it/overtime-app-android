@@ -1,0 +1,8 @@
+{
+  "name": "Overtime Tracker",
+  "description": "An offline-first Android application designed to log, organize, and store overtime hours. Includes local per diem logging and automated hourly earnings calculation based on the user's Excel sheet format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
